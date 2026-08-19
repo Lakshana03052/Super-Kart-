@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super-Kart! Agent Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">SK</div>
+      <div>
+        <p class="eyebrow">Your tiny team of aisle experts</p>
+        <h1>Super-Kart<span>!</span></h1>
+      </div>
+      <div class="status-pill"><span class="status-dot"></span> Orchestrator online</div>
+    </header>
+
+    <section class="workspace">
+      <aside class="panel agents-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">01 / The crew</p>
+            <h2>Pick your agents</h2>
+          </div>
+          <span class="count-badge" id="agent-count">4/4</span>
+        </div>
+        <p class="muted-copy">Switch aisles on when you want their expert eye in the chat.</p>
+        <div id="agent-list" class="agent-list"></div>
+        <button class="buy-button" id="buy-button" type="button"><span>Buy basket</span><strong>→</strong></button>
+        <p class="fine-print">Recommendations are playful guidance, not a checkout.</p>
+      </aside>
+
+      <section class="chat-panel">
+        <div class="chat-header">
+          <div>
+            <p class="section-kicker">02 / Live chat</p>
+            <h2>What are we hunting for?</h2>
+          </div>
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </div>
+        <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+        <form class="chat-form" id="chat-form">
+          <label class="sr-only" for="message-input">Ask Super-Kart for a recommendation</label>
+          <input id="message-input" name="message" type="text" autocomplete="off" placeholder="Try “a cozy face cream” or “best headphones”..." required>
+          <button type="submit" aria-label="Send message">Send <span>↗</span></button>
+        </form>
+        <p class="tip-line"><span>Tip</span> Mention what you’re shopping for and your aisle expert will jump in.</p>
+        <button class="refresh-button" id="refresh-button" type="button"><span aria-hidden="true">↻</span> Refresh chat</button>
+      </section>
+
+      <aside class="panel trace-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">03 / Control room</p>
+            <h2>Workflow trace</h2>
+          </div>
+          <span class="pulse-icon">⌁</span>
+        </div>
+        <p class="muted-copy">A little peek behind the recommendation.</p>
+        <div class="trace-list" id="trace-list"></div>
+        <div class="trace-footer"><span class="live-dot"></span><span id="trace-status">Waiting for a shopping mission</span></div>
+      </aside>
+    </section>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
